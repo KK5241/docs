@@ -34,7 +34,7 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ## Need help?
 
-### Troubleshooting
+### Troubleshooting1
 
 - If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
 - If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
